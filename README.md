@@ -10,7 +10,7 @@
 
 <p align="center"><a href="https://github.com/RaviShankarJha1/MotorPulse">View project</a> &nbsp; ✦ &nbsp; <a href="https://ravishankarjha1.github.io/MotorPulse/"><strong>Live demo ↗</strong></a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/MotorPulse#dashboard-gallery">Dashboard gallery</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/MotorPulse/blob/main/reports/quality_validation.json">Validation</a></p>
 
-<a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System"><img width="100%" src="assets/featured-2-harvest.svg" alt="Vegetable sorter · Jetson Nano. For a kitchen in Pune, I trained a detector on over 1,000 images. It recognizes 23 classes, including three rice varieties, and logs results in Firestore."></a>
+<a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System"><img width="100%" src="assets/featured-2-harvest-ravet.svg" alt="Vegetable sorter · Jetson Nano · ISKCON Ravet, Pune. I trained the detector on over 1,000 images. It recognizes 23 classes, including three rice varieties. The dashboard logs results in Firestore."></a>
 
 <p align="center"><a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System">View project</a> &nbsp; ✦ &nbsp; <a href="https://ravishankarjha1.github.io/Vegetable-Sorting-System/"><strong>Live demo ↗</strong></a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/train.py">Training</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/dashboard.py">Dashboard</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/docs/images/sorter-dashboard.jpg">Full image</a></p>
 
