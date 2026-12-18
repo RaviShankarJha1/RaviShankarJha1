@@ -1,28 +1,30 @@
 <img width="100%" src="assets/sunset.svg" alt="Ravi Shankar Jha • Embedded systems and edge AI">
 
+<img width="100%" src="assets/intro.svg" alt="About me">
+
 I’m Ravi, an Electronics and Telecommunication student at **Symbiosis Institute of Technology, Pune** (2028). I write firmware, work with FPGAs and train computer vision models for embedded devices. I’m also part of the TPC Photography Club.
 
-## Selected projects
+<img width="100%" src="assets/gallery.svg" alt="Selected projects">
 
-<a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System"><img width="100%" src="assets/nano.svg" alt="Vegetable sorter. I trained YOLOv10m on a collection of over 1,000 images for a kitchen in Pune. The model recognizes 23 classes, including three varieties of rice. The dashboard logs results in Firestore."></a>
+<a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System"><img width="100%" src="assets/harvest.svg" alt="Vegetable sorter · Jetson Nano. For a kitchen in Pune, I trained a detector on over 1,000 images. It recognizes 23 classes, including three rice varieties, and logs results in Firestore."></a>
 
 <p align="center"><a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/train.py">Training</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/dashboard.py">Dashboard</a></p>
 
-<a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller"><img width="100%" src="assets/imu.svg" alt="Quadcopter flight controller. I split the work between the two sides of an Arduino Uno Q. The STM32 runs a 500 Hz control loop, while Linux hosts the Streamlit dashboard that sends commands to the controller."></a>
+<a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller"><img width="100%" src="assets/uno-q.svg" alt="Quadcopter flight controller · Arduino UNO Q. The STM32 reads the IMU and updates four motor outputs at 500 Hz. The Linux side of the same board hosts the dashboard I use to send commands."></a>
 
 <p align="center"><a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/firmware/QuadX/QuadX.ino">Firmware</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/dashboard/main.py">Dashboard</a></p>
 
-<a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter"><img width="100%" src="assets/rp.svg" alt="FPGA velocity meter. Two sensors sit 2 cm apart. I used a 50 MHz FPGA counter to time the gap between signals. An RP2040 reads the result over UART and converts it to speed."></a>
+<a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter"><img width="100%" src="assets/gates.svg" alt="FPGA velocity meter · Shrike Lite  /  RP2040. Two gates sit 2 cm apart. I used a 50 MHz counter to time the crossing and an RP2040 to turn the elapsed time into a speed reading."></a>
 
 <p align="center"><a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter/blob/main/rtl/top.v">Verilog</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter/blob/main/sim/tb.sv">Simulation</a></p>
 
-<a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope"><img width="100%" src="assets/tft.svg" alt="Two-channel oscilloscope. I built a 555 timer circuit to generate an FSK test signal. An Uno samples both the raw and demodulated signals, and an ESP8266 plots the two traces on a 320 × 240 display."></a>
+<a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope"><img width="100%" src="assets/traces.svg" alt="Two-channel oscilloscope · ESP8266  /  ILI9341. I built a 555 timer circuit to generate an FSK signal. An Uno samples the raw and demodulated signals so I can compare the traces on one screen."></a>
 
 <p align="center"><a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope/blob/main/UnoAcquisition/UnoAcquisition.ino">Acquisition</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope/blob/main/ESP8266Display/ESP8266Display.ino">TFT display</a></p>
 
 <p align="center"><sub>Hardware reference photos · <a href="./CREDITS.md">Photographers and licenses</a></sub></p>
 
-## 🛠️ Tech Stack
+<img width="100%" src="assets/stack-title.svg" alt="Tech stack">
 
 <p align="center"><strong>Embedded Systems</strong></p>
 <p align="center">
@@ -58,3 +60,5 @@ I’m Ravi, an Electronics and Telecommunication student at **Symbiosis Institut
 ---
 
 <p align="center"><a href="https://www.linkedin.com/in/ravi-jha-1r8a56/">LinkedIn</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1?tab=repositories">All repositories</a></p>
+
+<img width="100%" src="assets/dusk.svg" alt="A sleeping pixel cat under the stars. Thanks for stopping by.">
