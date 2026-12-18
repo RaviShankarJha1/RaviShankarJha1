@@ -2,7 +2,7 @@
 
 <img width="100%" src="assets/intro.svg" alt="About me">
 
-I’m Ravi, an Electronics and Telecommunication student at **Symbiosis Institute of Technology, Pune** (2028). I write firmware, work with FPGAs and train computer vision models for embedded devices. I’m also part of the TPC Photography Club.
+<img width="100%" src="assets/bio.svg" alt="I’m Ravi, an Electronics and Telecommunication student at Symbiosis Institute of Technology, Pune (2028). I write firmware, work with FPGAs and train computer vision models for embedded devices. I’m also part of the TPC Photography Club.">
 
 <img width="100%" src="assets/gallery.svg" alt="Selected projects">
 
