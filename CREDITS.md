@@ -1,5 +1,7 @@
 # Project images
 
+The [MotorPulse dashboard](https://github.com/RaviShankarJha1/MotorPulse/blob/main/docs/images/misalignment.png) was captured locally during a synthetic belt misalignment scenario.
+
 Five project images come from [Ravi Shankar Jha’s LinkedIn projects](https://www.linkedin.com/in/ravi-jha-1r8a56/details/projects/). The profile panels show cropped views. Each project repository contains the full image.
 
 - [The sorter dashboard detecting onions in the camera feed](https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/docs/images/sorter-dashboard.jpg)
