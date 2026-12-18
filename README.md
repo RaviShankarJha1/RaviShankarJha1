@@ -8,7 +8,7 @@
 
 <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System"><img width="100%" src="assets/harvest.svg" alt="Vegetable sorter · Jetson Nano. For a kitchen in Pune, I trained a detector on over 1,000 images. It recognizes 23 classes, including three rice varieties, and logs results in Firestore."></a>
 
-<p align="center"><a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/train.py">Training</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/dashboard.py">Dashboard</a></p>
+<p align="center"><a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/train.py">Training</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/dashboard.py">Dashboard</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/docs/images/sorter-dashboard.jpg">Full image</a></p>
 
 <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller"><img width="100%" src="assets/uno-q.svg" alt="Quadcopter flight controller · Arduino UNO Q. The STM32 reads the IMU and updates four motor outputs at 500 Hz. The Linux side of the same board hosts the dashboard I use to send commands."></a>
 
@@ -16,13 +16,21 @@
 
 <a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter"><img width="100%" src="assets/gates.svg" alt="FPGA velocity meter · Shrike Lite  /  RP2040. Two gates sit 2 cm apart. I used a 50 MHz counter to time the crossing and an RP2040 to turn the elapsed time into a speed reading."></a>
 
-<p align="center"><a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter/blob/main/rtl/top.v">Verilog</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter/blob/main/sim/tb.sv">Simulation</a></p>
+<p align="center"><a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter/blob/main/rtl/top.v">Verilog</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter/blob/main/sim/tb.sv">Simulation</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter/blob/main/docs/images/velocity-meter.jpg">Full image</a></p>
 
 <a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope"><img width="100%" src="assets/traces.svg" alt="Two-channel oscilloscope · ESP8266  /  ILI9341. I built a 555 timer circuit to generate an FSK signal. An Uno samples the raw and demodulated signals so I can compare the traces on one screen."></a>
 
-<p align="center"><a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope/blob/main/UnoAcquisition/UnoAcquisition.ino">Acquisition</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope/blob/main/ESP8266Display/ESP8266Display.ino">TFT display</a></p>
+<p align="center"><a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope/blob/main/UnoAcquisition/UnoAcquisition.ino">Acquisition</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope/blob/main/ESP8266Display/ESP8266Display.ino">TFT display</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope/blob/main/docs/images/oscilloscope.jpg">Full image</a></p>
 
-<p align="center"><sub>Hardware reference photos · <a href="./CREDITS.md">Photographers and licenses</a></sub></p>
+<a href="https://github.com/RaviShankarJha1/Flex-Sensor-Robotic-Hand"><img width="100%" src="assets/hand.svg" alt="Flex sensor robotic hand · STM32F411  /  8051. Five flex sensors track how my fingers bend. An STM32 reads the glove and sends the data to an 8051 that drives five servos in the hand."></a>
+
+<p align="center"><a href="https://github.com/RaviShankarJha1/Flex-Sensor-Robotic-Hand">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Flex-Sensor-Robotic-Hand/blob/main/docs/images/hand-and-glove.jpg">Full image</a></p>
+
+<a href="https://github.com/RaviShankarJha1/Digital-Logic-ALU"><img width="100%" src="assets/alu.svg" alt="Arithmetic logic unit · Logic gates  /  Multiplexers. We wired full adders and logic gates on a digital trainer. Switches select the operation, and we checked the results against truth tables."></a>
+
+<p align="center"><a href="https://github.com/RaviShankarJha1/Digital-Logic-ALU">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Digital-Logic-ALU/blob/main/docs/images/alu.jpg">Full image</a></p>
+
+<p align="center"><sub>Project photos and Arduino UNO Q reference · <a href="./CREDITS.md">Image credits</a></sub></p>
 
 <img width="100%" src="assets/stack-title.svg" alt="Tech stack">
 
