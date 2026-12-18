@@ -1,25 +1,45 @@
-![Ravi Shankar Jha — Embedded systems and edge AI at Symbiosis Institute of Technology, Pune](assets/header.png)
+<img width="100%" src="assets/bench.svg" alt="Ravi Shankar Jha • Embedded systems and edge AI • Pune">
 
-I’m Ravi, an Electronics and Telecommunication student at Symbiosis Institute of Technology, Pune (Class of 2028). I work on **embedded systems and edge AI**, from training vision models to writing the firmware that connects them to hardware.
+<p align="center"><a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System">Vegetable sorter</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller">Flight controller</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter">Velocity meter</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope">Oscilloscope</a></p>
 
-For a kitchen inventory project in Pune, I collected and cleaned over 1,000 images and trained a YOLOv10 detector to recognize vegetables, pulses and rice varieties. I also build real-time controllers, like the 500 Hz flight controller running on the STM32 inside an Arduino UNO Q.
+<img width="100%" src="assets/about.svg" alt="About me">
 
-## Selected projects
+I’m **Ravi**, an Electronics and Telecommunication student at **Symbiosis Institute of Technology, Pune** (Class of 2028). I work on **embedded systems and edge AI**.
 
-<p>
-<a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System"><img width="49%" src="assets/sorter.png" alt="Vegetable sorter — YOLOv10m, OpenCV and Firestore"></a>
-<a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller"><img width="49%" src="assets/flight.png" alt="Quadcopter flight controller — STM32, C++ and a 500 Hz control loop"></a>
-<br>
-<a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter"><img width="49%" src="assets/timer.png" alt="FPGA velocity meter — 50 MHz Verilog timer and RP2040"></a>
-<a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope"><img width="49%" src="assets/scope.png" alt="Dual-channel oscilloscope — Arduino Uno, ESP8266 and ILI9341 TFT"></a>
-</p>
+I like projects where I can follow a signal all the way through a system. On my quadcopter, that means tracing a change in tilt from the IMU to the four motor outputs. In a kitchen in Pune, it meant getting a camera to tell basmati from sona masuri.
 
-## On my workbench
+Away from the workbench, I’m a member of the TPC Photography Club.
 
-- **Firmware** · C, C++, STM32, RP2040, ESP8266 and ESP32
-- **Edge AI and vision** · Python, OpenCV, YOLOv10, ONNX Runtime and Jetson Nano
-- **Digital design** · Verilog, FPGA timing, UART, SPI and I²C
+<img width="100%" src="assets/projects.svg" alt="Project gallery">
 
-Outside the lab, I’m a member of the TPC Photography Club at SIT Pune.
+<a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System"><img width="100%" src="assets/sorter.svg" alt="Vegetable sorter. The 23-class YOLOv10m checkpoint reached 86.95% mAP@50 on its validation split."></a>
 
-[Connect on LinkedIn](https://www.linkedin.com/in/ravi-jha-1r8a56/) · [Browse all repositories](https://github.com/RaviShankarJha1?tab=repositories)
+<p align="center"><a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/train.py">Training</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/dashboard.py">Dashboard</a></p>
+
+
+<a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller"><img width="100%" src="assets/flight.svg" alt="Flight controller. An Arduino Uno Q runs the control loop on its STM32 and the Streamlit dashboard on Linux."></a>
+
+<p align="center"><a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/firmware/QuadX/QuadX.ino">Firmware</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/dashboard/main.py">Dashboard</a></p>
+
+
+<a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter"><img width="100%" src="assets/timer.svg" alt="Velocity meter. The Verilog testbench checks UART timing, packet bytes and automatic re-arming."></a>
+
+<p align="center"><a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter/blob/main/rtl/top.v">Verilog</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter/blob/main/sim/tb.sv">Simulation</a></p>
+
+
+<a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope"><img width="100%" src="assets/scope.svg" alt="Oscilloscope. Four potentiometers control the display gain, sample interval and horizontal and vertical positions."></a>
+
+<p align="center"><a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope/blob/main/UnoAcquisition/UnoAcquisition.ino">Acquisition</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Arduino-Dual-Channel-Oscilloscope/blob/main/ESP8266Display/ESP8266Display.ino">TFT display</a></p>
+
+
+<img width="100%" src="assets/tools.svg" alt="Tools I use">
+
+| Area | Languages, hardware and libraries |
+| --- | --- |
+| Embedded systems | C, C++, STM32, RP2040, ESP32, ESP8266 |
+| Edge AI | Python, Jetson Nano, YOLOv10, OpenCV, ONNX Runtime |
+| Digital design | Verilog, FPGA, Icarus Verilog, UART, SPI, I²C |
+
+<p align="center"><a href="https://www.linkedin.com/in/ravi-jha-1r8a56/">Connect on LinkedIn</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1?tab=repositories">All repositories</a></p>
+
+<img width="100%" src="assets/night.svg" alt="Thanks for stopping by.">
