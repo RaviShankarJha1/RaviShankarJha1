@@ -12,7 +12,7 @@
 
 <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller"><img width="100%" src="assets/uno-q.svg" alt="Quadcopter flight controller · Arduino UNO Q. The STM32 reads the IMU and updates four motor outputs at 500 Hz. The Linux side of the same board hosts the dashboard I use to send commands."></a>
 
-<p align="center"><a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/firmware/QuadX/QuadX.ino">Firmware</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/dashboard/main.py">Dashboard</a></p>
+<p align="center"><a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/firmware/QuadX/QuadX.ino">Firmware</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/dashboard/main.py">Dashboard</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/docs/images/quadcopter.png">Full image</a></p>
 
 <a href="https://github.com/RaviShankarJha1/FPGA-Projectile-Velocity-Meter"><img width="100%" src="assets/gates.svg" alt="FPGA velocity meter · Shrike Lite  /  RP2040. Two gates sit 2 cm apart. I used a 50 MHz counter to time the crossing and an RP2040 to turn the elapsed time into a speed reading."></a>
 
@@ -30,7 +30,7 @@
 
 <p align="center"><a href="https://github.com/RaviShankarJha1/Digital-Logic-ALU">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Digital-Logic-ALU/blob/main/docs/images/alu.jpg">Full image</a></p>
 
-<p align="center"><sub>Project photos and Arduino UNO Q reference · <a href="./CREDITS.md">Image credits</a></sub></p>
+<p align="center"><sub>Project photos · <a href="./CREDITS.md">Image credits</a></sub></p>
 
 <img width="100%" src="assets/stack-title.svg" alt="Tech stack">
 

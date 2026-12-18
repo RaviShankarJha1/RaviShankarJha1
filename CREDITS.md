@@ -8,7 +8,9 @@ Five project images come from [Ravi Shankar Jha’s LinkedIn projects](https://w
 - [The flex-sensor glove on the left and the 3D-printed robotic hand on the right](https://github.com/RaviShankarJha1/Flex-Sensor-Robotic-Hand/blob/main/docs/images/hand-and-glove.jpg)
 - [The wired digital logic trainer with seven-segment displays](https://github.com/RaviShankarJha1/Digital-Logic-ALU/blob/main/docs/images/alu.jpg)
 
-The flight controller panel uses a reference image of the board.
+[Quadcopter prototype with the Arduino UNO Q installed](https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/docs/images/quadcopter.png) · Original photo by Ravi Shankar Jha.
+
+## Earlier board image
 
 - [Arduino UNO Q datasheet image](https://github.com/arduino/docs-content/blob/main/content/hardware/uno/boards/uno-q/datasheet/assets/featured.png) by Arduino · [CC BY-SA 4.0](https://github.com/arduino/docs-content/blob/main/LICENSE.md)
 
