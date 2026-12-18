@@ -10,7 +10,7 @@
 
 <p align="center"><a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/train.py">Training</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/dashboard.py">Dashboard</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Vegetable-Sorting-System/blob/main/docs/images/sorter-dashboard.jpg">Full image</a></p>
 
-<a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller"><img width="100%" src="assets/uno-q.svg" alt="Quadcopter flight controller · Arduino UNO Q. The STM32 reads the IMU and updates four motor outputs at 500 Hz. The Linux side of the same board hosts the dashboard I use to send commands."></a>
+<a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller"><img width="100%" src="assets/quadcopter-73ba86635a.svg" alt="Quadcopter flight controller · Arduino UNO Q. The STM32 reads the IMU and updates four motor outputs at 500 Hz. The Linux side of the same board hosts the dashboard I use to send commands."></a>
 
 <p align="center"><a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller">View project</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/firmware/QuadX/QuadX.ino">Firmware</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/dashboard/main.py">Dashboard</a> &nbsp; ✦ &nbsp; <a href="https://github.com/RaviShankarJha1/Wi-Fi-Controlled-Quadcopter-Flight-Controller/blob/main/docs/images/quadcopter.png">Full image</a></p>
 
